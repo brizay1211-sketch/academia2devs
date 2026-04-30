@@ -1,0 +1,42 @@
+classDiagram
+    class IDataPersona {
+        <<interface>>
+        +nombre: string
+        +edad: number
+        +genero: string
+    }
+    class IDataInscrito {
+        <<interface>>
+        +tipoCurso: number
+    }
+    IDataPersona <|-- IDataInscrito : Extiende
+    class Cl_mPersona {
+        <<abstract>>
+        -_nombre: string
+        -_edad: number
+        -_genero: string
+        +get nombre() string
+        +set nombre(n: string)
+        +get edad() number
+        +set edad(e: number)
+        +get genero() string
+        +set genero(g: string)
+    }
+    class Cl_mInscrito {
+        -_tipoCurso: number
+        +get tipoCurso() number
+        +set tipoCurso(tc: number)
+        +inversionBase() number
+        +montoDescuento() number
+        +inversionFinal() number
+    }
+    Cl_mPersona <|-- Cl_mInscrito : Hereda
+    class Cl_mAcademia {
+        -_inscritos: Cl_mInscrito[]
+        +agregarInscrito(inscrito: Cl_mInscrito) void
+        +calcularIngresoTotal() number
+        +calcularPorcentajeMenores() number
+        +get cantidadInscritos() number
+        +calcularPorcentajePorCurso(tipo: number) number
+    }
+    Cl_mAcademia "1" o-- "0..*" Cl_mInscrito : Contiene / Agrega

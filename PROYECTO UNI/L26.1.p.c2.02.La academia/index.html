@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Pagos - Academia</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e74c3c;
+            --bg: #f8f9fa;
+        }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: var(--bg); 
+            margin: 0; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh;
+        }
+        .container { 
+            width: 90%; 
+            max-width: 600px; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 12px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+        }
+        h1 { 
+            color: var(--primary); 
+            text-align: center; 
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+        }
+        #salidaAcademia { 
+            margin-top: 20px; 
+            line-height: 1.6;
+        }
+        .footer { 
+            text-align: center; 
+            margin-top: 30px; 
+            font-size: 0.85em; 
+            color: #95a5a6; 
+        }
+        /* Estilos para los datos que inyectarás desde la vista */
+        p { margin: 10px 0; color: #34495e; }
+        b { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1></h1>
+
+<div class="container">
+        <h1>Gestión de Inscripciones</h1>
+
+        <div style="background: #f1f2f6; padding: 15px; border-radius: 8px; margin-top: 20px;">
+            <h3 style="margin-top: 0; color: var(--primary);">Registrar Nuevo Alumno</h3>
+            
+            <input type="text" id="nombre" placeholder="Nombre" style="width: 93%; padding: 8px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <input type="number" id="edad" placeholder="Edad" style="width: 93%; padding: 8px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                <select id="sexo" style="flex: 1; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+                    <option value="M">Masculino</option>
+                    <option value="F">Femenino</option>
+                </select>
+                
+                <select id="tipoCurso" style="flex: 1; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+                    <option value="1">Inglés</option>
+                    <option value="2">Computación</option>
+                    <option value="3">I.A.</option>
+                </select>
+            </div>
+
+            <button id="btnAgregar" style="width: 100%; background: var(--accent); color: white; border: none; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: bold;">
+                Procesar Inscripción
+            </button>
+        </div>
+
+        <div id="salidaAcademia">
+            <p style="text-align: center;">Esperando registros...</p>
+        </div>
+
+        <div class="footer">
+            Development by Devs 
+        </div>
+    </div>
+        <div id="salidaAcademia">
+            <p style="text-align: center;">Procesando registros de la academia...</p>
+        </div>
+
+        <div class="footer">
+             
+        </div>
+    </div>
+
+    <script type="module" src="../dist/index.js"></script>
+</body>
+</html>
